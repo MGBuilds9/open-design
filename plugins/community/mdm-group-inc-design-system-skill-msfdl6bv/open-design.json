@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "mdm-group-inc-design-system-skill-msfdl6bv",
+  "title": "MDM Group Inc — Design System Skill",
+  "version": "0.1.0",
+  "description": "--- name: mdm-group-design-system description: Generate on-brand artifacts for MDM Group Inc (construction, Mississauga — six divisions) using the evidence-backed design system in this package: canonical orange #FBA935 w",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
