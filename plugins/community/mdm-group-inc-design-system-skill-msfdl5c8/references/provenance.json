@@ -1,0 +1,26 @@
+{
+  "candidateId": "5afc1abf-1ea0-4920-9dde-e7e3f3ff927f",
+  "projectId": "brand-mdm-group-inc-is-a-construction-company-mississa-a0a366",
+  "runId": "f9db32b3-55b0-442d-ba98-60f629b52f36",
+  "conversationId": "7d89b173-60b1-4a6d-b353-da638f96dde3",
+  "provenance": {
+    "summary": "Detected from SKILL.md, README.md after a successful run.",
+    "detectedAt": 1785890792473
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4401,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6997,
+      "copied": true
+    }
+  ]
+}
