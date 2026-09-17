@@ -1,0 +1,19 @@
+{
+  "candidateId": "d4bf68ee-6c5a-4702-8698-61799fbbf586",
+  "projectId": "cvmc",
+  "runId": "f50dc9a7-f105-40d9-a43d-dc3e334907b0",
+  "conversationId": "68782486-b87d-46d2-823a-6ca939a03e59",
+  "provenance": {
+    "summary": "Detected from AGENTS.md after a successful run.",
+    "detectedAt": 1789684587932
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "AGENTS.md",
+      "label": "AGENTS.md",
+      "size": 1980,
+      "copied": true
+    }
+  ]
+}

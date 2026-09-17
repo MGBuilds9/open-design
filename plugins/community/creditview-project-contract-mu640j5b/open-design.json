@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "creditview-project-contract-mu640j5b",
+  "title": "Creditview project contract",
+  "version": "0.1.0",
+  "description": "Read /Users/mkgbuilds/AGENTS.md and this file before work. Scope is this documentation repository; application work belongs in its owning repository. Preserve unrelated changes.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
